@@ -12,7 +12,7 @@
     <parent>
         <groupId>org.opendaylight.odlparent</groupId>
         <artifactId>odlparent</artifactId>
-        <version>15.0.2</version>
+        <version>15.1.1</version>
         <relativePath/>
     </parent>
 
@@ -120,7 +120,7 @@
         <dependency>
             <groupId>org.opendaylight.infrautils</groupId>
             <artifactId>inject.guice.testutils</artifactId>
-            <version>8.0.3</version>
+            <version>8.0.4</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
@@ -258,14 +258,14 @@
                         <link>https://hamcrest.org/JavaHamcrest/javadoc/3.0/</link>
                         <!-- FIXME: https://www.slf4j.org/apidocs/ when it works -->
                         <link>https://javadoc.io/doc/org.slf4j/slf4j-api/2.0.18/</link>
-                        <link>https://guava.dev/releases/33.6.0-jre/api/docs/</link>
+                        <link>https://guava.dev/releases/33.8.0-jre/api/docs/</link>
                         <link>https://commons.apache.org/proper/commons-lang/javadocs/api-release/</link>
 
-                        <link>https://www.javadoc.io/doc/org.opendaylight.odlparent/odlparent-docs/15.0.2/</link>
-                        <link>https://www.javadoc.io/doc/org.opendaylight.infrautils/infrautils-docs/8.0.3/</link>
-                        <link>https://www.javadoc.io/doc/org.opendaylight.yangtools/yangtools-docs/16.1.0/</link>
-                        <link>https://www.javadoc.io/doc/org.opendaylight.mdsal/mdsal-docs/17.0.2/</link>
-                        <link>https://www.javadoc.io/doc/org.opendaylight.controller/controller-docs/14.0.4/</link>
+                        <link>https://www.javadoc.io/doc/org.opendaylight.odlparent/odlparent-docs/15.1.1/</link>
+                        <link>https://www.javadoc.io/doc/org.opendaylight.infrautils/infrautils-docs/8.0.4/</link>
+                        <link>https://www.javadoc.io/doc/org.opendaylight.yangtools/yangtools-docs/16.2.0/</link>
+                        <link>https://www.javadoc.io/doc/org.opendaylight.mdsal/mdsal-docs/17.0.3/</link>
+                        <link>https://www.javadoc.io/doc/org.opendaylight.controller/controller-docs/14.0.5/</link>
                     </links>
 
                     <!--groups>
